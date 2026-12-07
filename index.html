@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Finance Tracker</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+</head>
+
+<body>
+    <header>
+        <h1>Personal Finance Tracker</h1>
+        <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Aktifkan mode gelap"
+            aria-pressed="false" title="Aktifkan mode gelap">☾</button>
+    </header>
+    <main>
+        <section class="summary">
+            <div class="summary-card balance-card">
+                <p>Saldo saat ini</p>
+                <p id="balance">Rp 0</p>
+            </div>
+
+            <div class="summary-card income-card">
+                <p>Pemasukan</p>
+                <p id="income">Rp 0</p>
+            </div>
+
+            <div class="summary-card expense-card">
+                <p>Pengeluaran</p>
+                <p id="expense">Rp 0</p>
+            </div>
+        </section>
+
+        <section class="transaction-section">
+            <h2>Tambah Transaksi</h2>
+            <form>
+                <div class="form-group">
+                    <label for="transaction-name">Nama transaksi</label>
+                    <input id="transaction-name" name="name" type="text">
+                </div>
+
+                <div class="form-group">
+                    <label for="transaction-amount">Jumlah</label>
+                    <div class="currency-input">
+                        <span>Rp</span>
+                        <input id="transaction-amount" name="amount" type="number" min="0">
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="transaction-category">Kategori</label>
+                    <select id="transaction-category" name="category">
+                        <option value="income">Pemasukan</option>
+                        <option value="expense">Pengeluaran</option>
+                    </select>
+                </div>
+
+                <button type="submit">Tambah</button>
+            </form>
+        </section>
+
+        <section class="history-section">
+            <h2>Riwayat Transaksi</h2>
+            <div class="search-group">
+                <label for="transaction-search">Cari Transaksi</label>
+                <input id="transaction-search" type="search" placeholder="">
+            </div>
+            <div id="transaction-list" class="transaction-list">
+                <p class="empty-state">Belum ada transaksi.</p>
+            </div>
+        </section>
+    </main>
+</body>
+
+</html>
