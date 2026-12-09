@@ -36,11 +36,10 @@ The application automatically calculates:
 - Total Income
 - Total Expenses
 
+
 All data is stored in Local Storage so information remains available after refreshing the page.
 
-<h3>Demo</h3>
-
-<img src="assets/demo.gif" alt="Finance Tracker Demo" width="900">
+![Screenshot of the Personal Finance Tracker web application showing a dashboard with a list of transactions, current balance, total income, and total expenses. The interface displays buttons for adding, editing, and deleting transactions. The layout is clean and modern with a dark mode enabled. The environment is a desktop browser window. Visible text includes headings such as Personal Finance Tracker, Current Balance, Income, and Expenses. The tone is practical and organized.](assets/demo.gif)
 
 ## What I Learned
 
