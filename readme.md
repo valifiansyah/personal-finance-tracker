@@ -40,7 +40,7 @@ All data is stored in Local Storage so information remains available after refre
 
 ## Demo
 
-assets/demo.gif
+![Finance Tracker Demo](assets/demo.gif)
 
 ## What I Learned
 
