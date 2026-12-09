@@ -38,9 +38,9 @@ The application automatically calculates:
 
 All data is stored in Local Storage so information remains available after refreshing the page.
 
-## Demo
+<h3>Demo</h3>
 
-![Animated demo of the Personal Finance Tracker showing transactions being added and dashboard totals updating in a clean desktop interface](assets/demo.gif)
+<img src="assets/demo.gif" alt="Finance Tracker Demo" width="900">
 
 ## What I Learned
 
