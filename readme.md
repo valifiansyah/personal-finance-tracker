@@ -40,7 +40,7 @@ All data is stored in Local Storage so information remains available after refre
 
 ## Demo
 
-![Finance Tracker Demo](assets/demo.gif)
+![Animated demo of the Personal Finance Tracker showing transactions being added and dashboard totals updating in a clean desktop interface](assets/demo.gif)
 
 ## What I Learned
 
