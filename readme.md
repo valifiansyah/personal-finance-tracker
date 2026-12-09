@@ -38,6 +38,10 @@ The application automatically calculates:
 
 All data is stored in Local Storage so information remains available after refreshing the page.
 
+## Demo
+
+![Finance Tracker Demo](assets/demo.gif)
+
 ## What I Learned
 
 Through this project I practiced:
